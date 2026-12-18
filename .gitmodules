@@ -5,3 +5,6 @@
 [submodule "grangersearch"]
 	path = grangersearch
 	url = https://github.com/nkorf/grangersearch
+[submodule "hodgerank"]
+	path = hodgerank
+	url = https://github.com/nkorf/hodgerank
